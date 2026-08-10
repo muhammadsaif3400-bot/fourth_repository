@@ -130,6 +130,7 @@ nav ul{
     padding:20px;
     color:white;
     height: 130px;
+    transform: transition 0.4s ease;
 }
 
 .top{
@@ -152,6 +153,7 @@ nav ul{
     border-bottom: 1px solid darkgoldenrod;
     border-left: 1px solid darkgoldenrod;
     border-right: 1px solid darkgoldenrod;
+    transform: translateY(-10px);
 }
 
 .geo{
@@ -382,6 +384,10 @@ footer{
 footer ul{
     flex-direction:column;
     gap:15px;
+}
+.linear{
+    width: 70px;
+    margin-left: 160px;
 }
 
 }
